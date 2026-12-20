@@ -90,3 +90,4 @@ Same JW-DPLL plus conflict-directed backjumping: every literal carries the set o
 - MiniSat 27, Glucose 31, Lingeling 8, CaDiCaL 22 conflicts; all four say UNSAT.
 - Glucose's DRUP proof (31 steps) is checked step by step by a separate reverse-unit-propagation checker in the script, ending in the empty clause: the instance provably has no solution.
 Conflict counts are measurements of these specific implementations; other solvers or heuristics give different counts.
+- Independent check with drat-trim (Marijn Heule's standard DRAT checker, commit 2e3b2dc): `drat-trim headline_instance.cnf headline_proof.drat` → `s VERIFIED`. The unsatisfiable core uses 54 of the 525 clauses. drat-trim rejects a fake proof on this instance and this proof on a satisfiable instance (`s NOT VERIFIED`).
