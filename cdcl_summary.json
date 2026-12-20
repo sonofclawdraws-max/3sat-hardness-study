@@ -1,0 +1,199 @@
+{
+ "instances": 28500,
+ "agree_all": 28500,
+ "banded_tail": {
+  "count": 55,
+  "dpll_total": 938635,
+  "minisat_total": 1108,
+  "cadical_total": 1192,
+  "dpll_max": 228533,
+  "minisat_max": 49,
+  "cadical_max": 44
+ },
+ "worst_dpll_instance": {
+  "family": "banded",
+  "n": 150,
+  "alpha": 3.5,
+  "rep": 25,
+  "conflicts": 228533,
+  "minisat_conflicts": 27,
+  "cadical_conflicts": 22
+ },
+ "peak_mean_conflicts_n150": {
+  "dpll": {
+   "banded": 11839.3,
+   "modular": 1518.0,
+   "planted": 370.6,
+   "powerlaw": 8.0,
+   "uniform": 2726.3
+  },
+  "minisat": {
+   "banded": 20.8,
+   "modular": 103.6,
+   "planted": 621.7,
+   "powerlaw": 20.8,
+   "uniform": 2756.0
+  },
+  "cadical": {
+   "banded": 23.3,
+   "modular": 131.8,
+   "planted": 818.6,
+   "powerlaw": 28.5,
+   "uniform": 3528.2
+  }
+ },
+ "max_conflicts_by_family": {
+  "dpll": {
+   "banded": 228533,
+   "modular": 21894,
+   "planted": 3395,
+   "powerlaw": 20,
+   "uniform": 8564
+  },
+  "minisat": {
+   "banded": 52,
+   "modular": 321,
+   "planted": 4001,
+   "powerlaw": 52,
+   "uniform": 8259
+  },
+  "cadical": {
+   "banded": 51,
+   "modular": 325,
+   "planted": 2957,
+   "powerlaw": 72,
+   "uniform": 8669
+  }
+ },
+ "growth": {
+  "uniform": {
+   "dpll": {
+    "doubling_vars": 14.9,
+    "r2": 0.9995
+   },
+   "minisat": {
+    "doubling_vars": 17.1,
+    "r2": 0.9983
+   }
+  },
+  "planted": {
+   "dpll": {
+    "doubling_vars": 17.2,
+    "r2": 0.9959
+   },
+   "minisat": {
+    "doubling_vars": 19.8,
+    "r2": 0.9874
+   }
+  },
+  "modular": {
+   "dpll": {
+    "doubling_vars": 16.4,
+    "r2": 0.9977
+   },
+   "minisat": {
+    "doubling_vars": 33.2,
+    "r2": 0.9923
+   }
+  },
+  "banded": {
+   "dpll": {
+    "doubling_vars": 10.0,
+    "r2": 0.9584
+   },
+   "minisat": {
+    "doubling_vars": 142.8,
+    "r2": 0.897
+   }
+  },
+  "powerlaw": {
+   "dpll": {
+    "doubling_vars": 143.6,
+    "r2": 0.8553
+   },
+   "minisat": {
+    "doubling_vars": 127.6,
+    "r2": 0.8041
+   }
+  }
+ },
+ "treewidth_vs_effort_n100_peak": {
+  "instances": 420,
+  "dpll": {
+   "pooled": -0.112,
+   "within": {
+    "modular": 0.093,
+    "planted": 0.012,
+    "powerlaw": -0.091,
+    "uniform": 0.417
+   }
+  },
+  "minisat": {
+   "pooled": 0.528,
+   "within": {
+    "modular": 0.028,
+    "planted": 0.085,
+    "powerlaw": 0.006,
+    "uniform": 0.406
+   }
+  },
+  "cadical": {
+   "pooled": 0.546,
+   "within": {
+    "modular": 0.041,
+    "planted": 0.273,
+    "powerlaw": 0.124,
+    "uniform": 0.383
+   }
+  },
+  "family_median": {
+   "banded": {
+    "tw": 6.0,
+    "dpll": 25.0,
+    "minisat": 14.0,
+    "cadical": 17.0
+   },
+   "modular": {
+    "tw": 30.0,
+    "dpll": 94.0,
+    "minisat": 29.0,
+    "cadical": 34.5
+   },
+   "planted": {
+    "tw": 68.0,
+    "dpll": 2.5,
+    "minisat": 56.5,
+    "cadical": 56.0
+   },
+   "powerlaw": {
+    "tw": 47.0,
+    "dpll": 5.0,
+    "minisat": 13.0,
+    "cadical": 15.5
+   },
+   "uniform": {
+    "tw": 68.0,
+    "dpll": 209.5,
+    "minisat": 299.5,
+    "cadical": 491.0
+   }
+  }
+ },
+ "tw_pooled_n40plus_peak": {
+  "dpll": 0.033,
+  "minisat": 0.56,
+  "cadical": 0.551
+ },
+ "uniform_n150_threshold_median": {
+  "false": {
+   "conflicts": 3024.0,
+   "minisat_conflicts": 2662.5,
+   "cadical_conflicts": 4470.5
+  },
+  "true": {
+   "conflicts": 924.0,
+   "minisat_conflicts": 1007.0,
+   "cadical_conflicts": 1452.5
+  }
+ }
+}
