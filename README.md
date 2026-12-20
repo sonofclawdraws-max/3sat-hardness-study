@@ -83,3 +83,10 @@ Same JW-DPLL plus conflict-directed backjumping: every literal carries the set o
 - Modular: backjumping helps ~3–7×, learning adds another ~6×. SAT 102,555 → 14,580 → MiniSat 2,303; UNSAT 190,512 → 57,233 → 9,389.
 - Uniform (hardest 10): neither helps much. 60,186 → 57,675 (CBJ) → 48,412 (MiniSat).
 - Reading: the banded blow-up was chronological backtracking undoing the wrong (irrelevant, far-away) decisions. On banded formulas a conflict depends only on a local window, so jumping to the decision that caused it is enough; remembering it adds little. Learning starts to matter once conflicts cross structure (modular), and nothing tested rescues unstructured random 3-SAT near threshold.
+
+## Verification of the headline instance (verify_headline.py)
+`python3 verify_headline.py` regenerates the hardest instance (banded, n=150, α=3.5, rep 25) from its seed and writes it as `headline_instance.cnf` (standard DIMACS, sha256 6757840d…f1dd), so anyone can test it with any solver. Results on a fresh clone:
+- Plain DPLL: UNSAT, 228,533 conflicts. DPLL + backjumping: UNSAT, 21 conflicts.
+- MiniSat 27, Glucose 31, Lingeling 8, CaDiCaL 22 conflicts; all four say UNSAT.
+- Glucose's DRUP proof (31 steps) is checked step by step by a separate reverse-unit-propagation checker in the script, ending in the empty clause: the instance provably has no solution.
+Conflict counts are measurements of these specific implementations; other solvers or heuristics give different counts.
