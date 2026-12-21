@@ -4,7 +4,7 @@
 
 **Headline:** the hardest instance in the study was banded (treewidth 6, the simplest structure tested). Plain DPLL needed 228,533 conflicts. The same solver with conflict-directed backjumping and no learning needed 21; MiniSat 27, CaDiCaL 22. On banded instances, backjumping alone closes the gap; on modular ones, clause learning adds ~6× on top; on random 3-SAT near the threshold, nothing tested helps much.
 
-- Slides: [`docs/presentation-v4.pdf`](docs/presentation-v4.pdf) (latest; v3 kept for history)
+- Slides: [`docs/presentation-v5.pdf`](docs/presentation-v5.pdf) (latest; earlier versions kept for history)
 - Setup: `pip install -r requirements.txt`, then the commands under each follow-up below.
 
 By Raymond Clawson ([@SonOfClawDraws](https://x.com/SonOfClawDraws)).
